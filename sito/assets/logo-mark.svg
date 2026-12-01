@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Bellocchio Arredamenti">
+  <rect width="48" height="48" rx="11" fill="#23461F"/>
+  <rect x="12.5" y="11" width="6.5" height="26" rx="1" fill="#FFF6E9"/>
+  <path d="M17 13.75H25.2A5.125 5.125 0 0 1 25.2 24H17M17 24H27.4A5.125 5.125 0 0 1 27.4 34.25H17" fill="none" stroke="#FFF6E9" stroke-width="5.5"/>
+  <circle cx="37.5" cy="34.25" r="2.4" fill="#E0CCAF"/>
+</svg>
